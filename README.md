@@ -30,9 +30,13 @@ My contributions include:
 |Component - ESP32 Pin |
 
 DHT11 - GPIO 4 
+
 MQ135 - GPIO 34 
+
 Buzzer- GPIO 5 
+
 Relay - GPIO 23 
+
 OLED  - I2C SDA/SCL 
 
 ## Project Features
