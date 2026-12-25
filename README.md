@@ -19,11 +19,12 @@ My contributions include:
 - ESP32
 - MQ135 Air Quality Sensor
 - DHT11 Temperature and Humidity Sensor
-- SH1106 OLED Display (128×64)
+- OLED Display 
 - Buzzer
 - Relay Module
-- Air Purification Fan
-- Filter
+- Coreless motor Fan
+- Air Purification Filter
+- Charging Module
 
 ## Pin Configuration
 
